@@ -6,7 +6,6 @@ Free and open source sandbox game with online multiplayer, world editor, gamemod
 
 ### Links
 [<img alt="Download link" height="24px" src="https://img.shields.io/badge/Download%20the%20latest%20beta%20-%20%2F?color=teal">](https://github.com/caelan-douglas/tinybox/releases/latest)<br><br>
-[<img alt="Contrib guidelines link" height="24px" src="https://img.shields.io/badge/Contribute!%20-%20%2F?color=grey">](docs/CONTRIBUTING.md)<br>
 [<img alt="Hosting a server link" height="24px" src="https://img.shields.io/badge/Hosting%20a%20server%20-%20%2F?color=grey">](docs/SERVERS.md)<br>
 [<img alt="Promo video link" height="24px" src="https://img.shields.io/badge/Short%20promo%20video%20(youtube)%20-%20%2F?color=darkred">](https://www.youtube.com/watch?v=_35vkHCguak)<br>
 
