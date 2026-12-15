@@ -1,3 +1,12 @@
+# Archive note
+
+This game is archived because I am no longer developing it. It started off as a multiplayer test project and thus has a weird mix of P2P and server based multiplayer, very inefficient systems for handling things like brick groups and world loading, and generally needs a huge refactor in pretty much all areas.
+
+Of course, it is under AGPL so feel free to fork and make your own version, if you really want. Just be aware of the above points ;)
+
+That said, I did very much enjoy working on this game, so perhaps later I will make another FOSS online game with the many things I've learned from Tinybox's development in mind.
+
+#
 <br>
 <img style="padding-bottom: 30px" src=title.png width="250px"></p>
 <img src=.export_exclude/promo-gif.gif width="500px">
